@@ -1,2 +1,2 @@
 # CPP-Programming
-My C++ programming journey though practice and learning.
+My C++ programming journey through practice and learning.
